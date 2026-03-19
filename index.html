@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tanishq Mehta-Portfolio</title>
+  <link rel="icon" type="image/x-icon" href="TM.ico">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="port.css" />
+</head>
+
+<body>
+
+  <div id="app">
+
+
+    <aside id="sidebar">
+
+
+      <button class="side-btn active" data-target="photos" onclick="sideNav(this)">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+        </div>
+        <span class="side-label">Projects</span>
+      </button>
+
+      <button class="side-btn" data-target="certs" onclick="sideNav(this)">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="8" r="6" />
+            <path d="M9 22V16l3 2 3-2v6" />
+          </svg>
+        </div>
+        <span class="side-label">Certificates</span>
+      </button>
+
+      <button class="side-btn" data-target="skills" onclick="sideNav(this)">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+        </div>
+        <span class="side-label">Skills</span>
+      </button>
+
+      <button class="side-btn" data-target="contact" onclick="sideNav(this)">
+        <div class="icon-wrap">
+          <svg viewBox="0 0 24 24">
+            <polygon points="12 2 22 22 12 17 2 22" />
+          </svg>
+        </div>
+        <span class="side-label">Contact</span>
+      </button>
+
+      <a href="resume.pdf" download>
+        <button class="side-btn" data-target="resume">
+          <div class="icon-wrap">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+
+              <path d="M12 3v12"></path>
+              <path d="M7 10l5 5 5-5"></path>
+
+              <path d="M5 21h14"></path>
+            </svg>
+          </div>
+          <span class="side-label">Resume</span>
+        </button>
+      </a>
+    </aside>
+
+    <!-- ═══════════ MAIN ═══════════ -->
+    <div id="main">
+
+      <!-- Profile Header -->
+      <div id="profile-header">
+        <div class="avatar-ring">
+
+          <img class="avatar" src="./Profile.JPG" alt="Tanishq Mehta" />
+        </div>
+
+        <div class="profile-details">
+          <h1>tanishq_mehta</h1>
+          <div class="handle">Tanishq Mehta</div>
+          <div class="tagline">Always a learner</div>
+
+          <div class="bio-lines">
+            <div class="bio-line"><span class="em">🌐</span> Building websites with HTML, CSS, JS &amp; PHP</div>
+            <div class="bio-line"><span class="em">⚡</span> Java | Python | MySQL | Firebase</div>
+            <div class="bio-line"><span class="em">💻</span> Dev tools: VS Code · Git · GitHub · Figma</div>
+          </div>
+
+          <div class="ext-links">
+            <a class="ext-link" href="https://www.instagram.com/gt._edits/" target="_blank">instagram.com/gt._edits/</a>
+            <a class="ext-link" href="https://gtedits-portfolio.vercel.app/"
+              target="_blank">gtedits-portfolio.vercel.app/</a>
+            <a class="ext-link" href="https://github.com/gt228-tan" target="_blank">github.com/gt228-tan</a>
+          </div>
+
+          <div class="action-row">
+            <button class="btn btn-filled" onclick="openTab('projects')">Explore</button>
+            <button class="btn btn-ghost" onclick="scrollToId('contact')">Message</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tab Bar -->
+      <div id="tab-bar">
+        <div class="tab active" data-tab="projects" onclick="switchTab(this)">
+          <svg viewBox="0 0 24 24">
+            <circle cx="12" cy="12" r="10" />
+            <polygon points="10 8 16 12 10 16 10 8" />
+          </svg>
+          Projects
+        </div>
+        <div class="tab" data-tab="about" onclick="switchTab(this)">
+          <svg viewBox="0 0 24 24">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+          About
+        </div>
+        <div class="tab" data-tab="photos" onclick="switchTab(this)">
+          <svg viewBox="0 0 24 24">
+            <rect x="3" y="3" width="7" height="7" rx="1.5" />
+            <rect x="14" y="3" width="7" height="7" rx="1.5" />
+            <rect x="3" y="14" width="7" height="7" rx="1.5" />
+            <rect x="14" y="14" width="7" height="7" rx="1.5" />
+          </svg>
+          Photo
+        </div>
+
+
+      </div>
+
+      <section class="section" id="projects">
+        <p class="section-title">Projects</p>
+
+        <a class="project-card" href="https://gtedits-portfolio.vercel.app/" target="_blank">
+          <div>
+            <h4>GT Edits Portfolio Website</h4>
+            <p>Editor Personal portfolio built with HTML, CSS, and JavaScript — deployed on Vercel.</p>
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span
+              class="tag">Vercel</span><span class="tag">Firebase Realtime Database</span>
+          </div>
+          <span class="arrow-icon">↗</span>
+        </a>
+
+        <a class="project-card" href="https://github.com/gt228-tan/Desi-Safar---Travel-Explorer" target="_blank">
+          <div>
+            <h4>Desi Safar-Travel Explorer</h4>
+            <p> It is a travel platform built for the modern Indian traveler who wants to explore incredible
+              destinations
+              across India. The platform specializes in authentic, budget-friendly, and culturally-rich travel
+              experiences, all curated with a true desi touch..</p>
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span
+              class="tag">PHP</span><span class="tag">MySQL</span>
+          </div>
+          <span class="arrow-icon">↗</span>
+        </a>
+
+        <a class="project-card" href="https://paav-esports.vercel.app/" target="_blank">
+          <div>
+            <h4>Paav Esports </h4>
+            <p>It is a members-only competitive gaming community website that serves as a central hub for tournament
+              registration, player tracking, and community memories.</p>
+            <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Google Sheet API</span>
+          </div>
+          <span class="arrow-icon">↗</span>
+        </a>
+
+      </section>
+      <!-- ── PHOTOS ── -->
+      <section class="section" id="photos">
+        <p class="section-title">Photos</p>
+        <div class="photo-grid">
+          <div class="photo-cell" style="background:#3b3028;">
+            <img src="./Photos/Img3.jpeg" alt="">
+          </div>
+          <div class="photo-cell" style="background:#3b3028;">
+            <img src="./Photos/Img1.jpg" alt="">
+          </div>
+          <div class="photo-cell" style="background:#3b3028;">
+            <img src="./Photos/GDG.jpg" alt="">
+          </div>
+
+        </div>
+      </section>
+
+      
+      
+
+      <!-- ── ABOUT ── -->
+      <section class="section hidden" id="about">
+        <p class="section-title">About</p>
+        <div class="about-text">
+          <p>Hi, I'm <strong>Tanishq Mehta</strong> — a passionate web developer and lifelong learner. I enjoy building
+            clean, functional websites and exploring new technologies every day.</p>
+          <p>I work primarily with <strong>HTML, CSS, JavaScript, and PHP</strong> for web development — from responsive
+            frontends to server-side backends. For data I rely on <strong>MySQL</strong> and <strong>Firebase</strong>,
+            and I love the speed of real-time apps.</p>
+          <p>On the language side, <strong>Java</strong> and <strong>Python</strong> keep my problem-solving sharp. My
+            daily toolkit revolves around <strong>VS Code, Git, GitHub</strong>, and <strong>Figma</strong> for
+            everything from version control to UI design.</p>
+          <p>Always building. Always learning. Open to collaborations and opportunities.</p>
+        </div>
+      </section>
+
+      <!-- ── CERTIFICATES ── -->
+      <section class="section" id="certs">
+        <p class="section-title">Certificates</p>
+
+        <a href="./Certificates/Coursera_Core_Java.pdf" target="_blank" class="certilink">
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M9 22V16l3 2 3-2v6" />
+              </svg>
+            </div>
+            <div>
+              <h4>Core Java Specalization</h4>
+              
+            </div>
+          </div>
+        </a>
+        
+         <a href="Certificates/DSA Certificate .pdf" target="_blank" class="certilink">
+           <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M9 22V16l3 2 3-2v6" />
+              </svg>
+            </div>
+            <div>
+              <h4>Foundations of Data Structures and Algorithm Analysis</h4>
+           
+            </div>
+                   </div>
+         </a>
+
+         <a href="Certificates/Programming in Python.pdf" target="_blank" class="certilink">
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M9 22V16l3 2 3-2v6" />
+              </svg>
+            </div>
+            <div>
+              <h4>Programming in Python: A Hands-on Introduction</h4>
+            </div>
+          </div>
+        </a>
+
+        <a href="Certificates/DAA.pdf" target="_blank" class="certilink">
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M9 22V16l3 2 3-2v6" />
+              </svg>
+            </div>
+            <div>
+              <h4>Algorithm Design: Mastering Computational Problem Solving</h4>
+            </div>
+          </div>
+        </a>
+
+
+          <a href="Certificates/Fundamentals of UI UX Design.pdf" target="_blank" class="certilink">
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M9 22V16l3 2 3-2v6" />
+              </svg>
+            </div>
+            <div>
+              <h4>Fundamentals of UI UX Design</h4>
+            </div>
+          </div>
+        </a>
+
+
+
+        
+
+
+        <a href="Certificates/CyberYuva.pdf" target="_blank" class="certilink">
+          <div class="cert-card">
+            <div class="cert-icon">
+              <svg viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="6" />
+                <path d="M9 22V16l3 2 3-2v6" />
+              </svg>
+            </div>
+            <div>
+              <h4>Cyber Aware Yuva Program</h4>
+            </div>
+          </div>
+        </a>
+
+       
+
+       
+
+        
+      </section>
+
+      <!-- ── SKILLS ── -->
+      <section class="section" id="skills">
+        <p class="section-title">Skills</p>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Technical Skills</div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-dark">HTML</span>
+            <span class="skill-pill pill-dark">CSS</span>
+            <span class="skill-pill pill-dark">JavaScript</span>
+
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Backend &amp; Data</div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-dark">PHP</span>
+            <span class="skill-pill pill-dark">Java</span>
+            <span class="skill-pill pill-dark">Python</span>
+            <span class="skill-pill pill-dark">MySQL</span>
+            <span class="skill-pill pill-dark">Firebase</span>
+          </div>
+        </div>
+
+        <div class="skill-group">
+          <div class="skill-group-title">Tools</div>
+          <div class="skill-pills">
+            <span class="skill-pill pill-light">VS Code</span>
+            <span class="skill-pill pill-light">Git</span>
+            <span class="skill-pill pill-light">GitHub</span>
+            <span class="skill-pill pill-light">Vercel</span>
+            <span class="skill-pill pill-light">Figma</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ── CONTACT ── -->
+      <section class="section" id="contact">
+        <p class="section-title">Contact</p>
+        <div class="contact-grid">
+          <a class="contact-card" href="https://www.linkedin.com/in/tanishq-mehta-51055127b/" target="_blank">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
+                <rect x="2" y="9" width="4" height="12" />
+                <circle cx="4" cy="4" r="2" />
+              </svg>
+            </div>
+            <div>
+              <h5>LinkedIn</h5>
+              <p>Connect professionally</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="https://github.com/gt228-tan" target="_blank">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22" />
+              </svg>
+            </div>
+            <div>
+              <h5>GitHub</h5>
+              <p>github.com/gt228-tan</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="mailto:gtbtbhay22@gmail.com">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>
+            </div>
+            <div>
+              <h5>Gmail</h5>
+              <p>Send an email</p>
+            </div>
+          </a>
+
+          <a class="contact-card" href="https://www.instagram.com/gt._edits/" target="_blank">
+            <div class="contact-card-icon">
+              <svg viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+            </div>
+            <div>
+              <h5>Instagram</h5>
+              <p>@gt._edits</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <footer>
+        <div class="footer-col">
+          <span>Navigate</span>
+          <span class="footer-link" onclick="switchTabByName('photos')">Home</span>
+          <span class="footer-link" onclick="switchTabByName('about')">About</span>
+          <span class="footer-link" onclick="switchTabByName('projects')">Projects</span>
+          <span class="footer-link" onclick="scrollToId('certs')">Certificates</span>
+          <span class="footer-link" onclick="scrollToId('skills')">Skills</span>
+        </div>
+        <div class="footer-col" style="text-align:right;">
+          <span>Social</span>
+          <a class="footer-link" href="https://www.linkedin.com/in/tanishq-mehta-51055127b/"
+            target="_blank">LinkedIn</a>
+          <a class="footer-link" href="https://github.com/gt228-tan" target="_blank">GitHub</a>
+          <a class="footer-link" href="mailto:gtbtbhay22@gmail.com">Gmail</a>
+          <a class="footer-link" href="https://www.instagram.com/gt._edits/" target="_blank">Instagram</a>
+        </div>
+      </footer>
+
+    </div><!-- /main -->
+  </div><!-- /app -->
+
+  <script src="port.js"></script>
+</body>
+
+</html>
