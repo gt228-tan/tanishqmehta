@@ -1,7 +1,7 @@
 
     :root {
-      --bg:        #020049;
-      --sidebar:   #2d2960;
+      --bg:        #091413;
+      --sidebar:   #04100f;
       --card:      #cee9ff;
       --text:      #ffffff;
       --muted:     #7a776f;
@@ -189,7 +189,7 @@
       letter-spacing: 0.3px;
     }
     .btn:active { transform: scale(0.97); }
-    .btn-filled { background: var(--accent); color: #0d00ff; }
+    .btn-filled { background: var(--accent); color: #285A48; }
     .btn-filled:hover { background: #d2c9ff; }
     .btn-ghost { background: transparent; color: var(--accent); }
     .btn-ghost:hover { background: var(--accent); color: #f5f2ee; }
@@ -199,7 +199,7 @@
       display: flex;
       border-bottom: 1px solid var(--border);
       padding: 0 52px;
-      background: #0b004b;
+      background: #000000;
       position: sticky;
       justify-content: center;
       top: 0;
@@ -288,7 +288,7 @@
 
     /* ── Project Cards ───────────────────────────── */
     .project-card {
-      background: #040320;
+      background: #091413 ;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 22px 26px;
@@ -328,7 +328,7 @@
 
     /* ── Cert Cards ──────────────────────────────── */
     .cert-card {
-      background: #020049;
+      background: #091413 ;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 24px;
@@ -390,7 +390,7 @@
       max-width: 580px;
     }
     .contact-card {
-      background: #05005e;
+      background: #091413 ;
       border: 1px solid var(--border);
       border-radius: 14px;
       padding: 18px 20px;
@@ -398,7 +398,7 @@
       align-items: center;
       gap: 16px;
       text-decoration: none;
-      color: inherit;
+      color: #B0E4CC;
       transition: box-shadow 0.2s, transform 0.2s;
       cursor: pointer;
     }
@@ -406,13 +406,13 @@
     .contact-card-icon {
       width: 44px; height: 44px;
       border-radius: 11px;
-      background: #05005e;
+      background: #285A48;
       display: flex; align-items: center; justify-content: center;
       flex-shrink: 0;
     }
     .contact-card-icon svg { width: 20px; height: 20px; stroke: var(--accent); fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
     .contact-card h5 { font-size: 14px; font-weight: 600; color: var(--text); margin-bottom: 2px; }
-    .contact-card p { font-size: 12px; color: var(--muted); }
+    .contact-card p { font-size: 12px; color: #B0E4CC; }
 
     /* ── Footer ──────────────────────────────────── */
     footer {
@@ -421,7 +421,7 @@
       display: flex;
       justify-content: space-between;
       align-items: flex-start;
-      background: #090031;
+      background: #091413;
       margin-top: 10px;
     }
     .footer-col { display: flex; flex-direction: column; gap: 8px; }
