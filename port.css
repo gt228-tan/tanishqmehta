@@ -947,17 +947,76 @@ footer {
 
 /* ── Responsive Design ───────────────────────────────────────── */
 @media (max-width: 768px) {
+  #page-wrapper {
+    padding: 12px 12px 40px;
+  }
+
+  #top-nav {
+    top: 10px;
+    flex-direction: column;
+    gap: 8px;
+    border-radius: 24px;
+    padding: 8px 10px;
+    overflow: hidden;
+    max-width: 100%;
+  }
+
+  .nav-left {
+    width: 100%;
+    justify-content: center;
+    gap: 3px;
+    overflow-x: auto;
+    white-space: nowrap;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    padding: 2px 4px;
+  }
+
+  .nav-left::-webkit-scrollbar {
+    display: none;
+  }
+
+  .nav-pill {
+    font-size: 10px;
+    padding: 5px 8px;
+    flex-shrink: 0;
+  }
+
+  .nav-right {
+    width: 100%;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .nav-social {
+    width: 28px;
+    height: 28px;
+    font-size: 10px;
+  }
+
+  .contact-btn {
+    padding: 5px 12px;
+    font-size: 10px;
+  }
+
   #notebook-sheet {
-    padding: 28px 20px;
+    padding: 28px 18px;
+    margin-top: 14px;
+    border-radius: 12px;
+  }
+
+  .pixel-title-box {
+    padding: 10px 20px;
+    max-width: 100%;
   }
 
   .pixel-name {
-    font-size: 54px;
-    letter-spacing: 4px;
+    font-size: clamp(32px, 9vw, 52px);
+    letter-spacing: 3px;
   }
 
   .hero-statement h2 {
-    font-size: 28px;
+    font-size: clamp(20px, 6vw, 26px);
   }
 
   .left-avatar, .right-avatar {
@@ -966,23 +1025,68 @@ footer {
 
   .about-grid {
     grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .handwriting-bio {
+    font-size: 20px;
   }
 
   .chamfer-body {
     grid-template-columns: 1fr;
+    padding: 18px 16px;
+    gap: 16px;
+  }
+
+  .project-preview {
+    aspect-ratio: 16/9;
   }
 
   .contact-grid {
     grid-template-columns: 1fr;
+    gap: 12px;
   }
 
   .photo-grid {
     grid-template-columns: 1fr;
   }
+}
 
-  #top-nav {
+@media (max-width: 480px) {
+  #notebook-sheet {
+    padding: 20px 12px;
+  }
+
+  .nav-pill {
+    font-size: 9.5px;
+    padding: 4px 6px;
+  }
+
+  .nav-left {
+    gap: 2px;
+  }
+
+  .hero-actions {
     flex-direction: column;
     gap: 10px;
-    border-radius: 20px;
+    align-items: stretch;
+  }
+
+  .dark-btn, .ghost-btn {
+    justify-content: center;
+    width: 100%;
+    text-align: center;
+  }
+
+  footer {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    text-align: center;
+  }
+
+  .align-right {
+    text-align: center;
   }
 }
+

@@ -1,154 +1,61 @@
-<div align="center">
+# 🌐 Tanishq Mehta — Personal Portfolio
 
-# 🌐 Tanishq Mehta — Portfolio
-
-A modern, Instagram-inspired personal portfolio website built with vanilla **HTML**, **CSS**, and **JavaScript**.
-
-[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-
-**[🔗 Live Demo](https://tanishqmehta.vercel.app/)**
-
-</div>
+Welcome to my personal portfolio repository! I am a Web & Full-Stack Developer passionate about creating clean, fast, and intuitive digital experiences.
 
 ---
 
-## ✨ Features
+## 👤 About Me
 
-| Feature | Description |
-|---------|-------------|
-| 🎨 **Dark Theme UI** | Deep blue/indigo color scheme with clean typography using DM Sans & DM Serif Display |
-| 📂 **Tab Navigation** | Switch between Projects, About, and Photo sections using a sticky tab bar |
-| 🧭 **Sidebar Navigation** | Fixed sidebar with icon-based quick links to all sections |
-| 💼 **Projects Section** | Showcases live projects with tech-stack tags and external links |
-| 📜 **Certificates Section** | Displays earned certifications with downloadable PDF links |
-| 🛠️ **Skills Section** | Categorized skill pills (Technical, Backend & Data, Tools) |
-| 📬 **Contact Section** | Direct links to LinkedIn, GitHub, Gmail, and Instagram |
-| 📸 **Photo Gallery** | Grid-based photo gallery with hover effects |
-| 📄 **Resume Download** | One-click resume download from the sidebar |
-| 📱 **Fully Responsive** | Adapts to mobile screens (≤ 640px) with compact sidebar and stacked layouts |
-| 🎞️ **Smooth Animations** | Fade-up section transitions and hover micro-interactions |
+I'm a Web Developer currently pursuing **BTech in Information Technology** at Charusat University. I focus on building modern, performant web applications and software solutions with a strong emphasis on clean user interfaces, solid software architecture, and practical functionality.
+
+- 🎓 **Education**: 
+  - **BTech in Information Technology** — Charusat University (July 2025 – Present | CGPA: 7.60)
+  - **Diploma in Information Technology** — B&B Polytechnic, V.V. Nagar (September 2022 – May 2025 | CGPA: 9.27)
+- 🛠️ **Skills & Tech Stack**: React, Express.js, Node.js, JavaScript, HTML5, CSS3, PHP, Python, Java, MySQL, MongoDB, Firebase, Git, VS Code, Figma
+- 📍 **Location**: India
 
 ---
 
-## 📁 Project Structure
+## 🌐 Deployed Link
 
-```
-Portfolio/
-├── Certificates/               # PDF certificate files
-│   ├── Coursera_Core_Java.pdf
-│   ├── CyberYuva.pdf
-│   ├── DAA.pdf
-│   ├── DSA Certificate .pdf
-│   ├── Fundamentals of UI UX Design.pdf
-│   └── Programming in Python.pdf
-├── Photos/                     # Gallery images
-│   ├── GDG.jpg
-│   ├── GT3.png
-│   ├── Img1.jpg
-│   ├── Img2.jpeg
-│   └── Img3.jpeg
-├── index.html                  # Main HTML – layout, sections, content
-├── port.css                    # All styles – layout, components, responsive
-├── port.js                     # Tab switching, sidebar nav, scroll logic
-├── Profile.JPG                 # Profile avatar image
-├── TM.ico                      # Favicon
-├── resume.pdf                  # Downloadable resume
-└── README.md                   # This file
-```
+- **Live Portfolio Website**: [https://tanishqmehta.vercel.app/](https://tanishqmehta.vercel.app/)
 
 ---
 
-## 🖥️ Sections Overview
+## 📄 Resume Link
 
-### 🔹 Profile Header
-Displays the avatar, username, tagline, bio-lines listing tech stack, and external links (Instagram, portfolio, GitHub). Includes **Explore** and **Message** action buttons.
-
-### 🔹 Projects
-Lists real-world projects as interactive cards with descriptions and tech-stack tags:
-- **GT Edits Portfolio Website** — Deployed on Vercel with Firebase Realtime Database
-- **Desi Safar — Travel Explorer** — PHP & MySQL powered travel platform
-- **Paav Esports** — Gaming community site with Google Sheet API integration
-
-### 🔹 Photo Gallery
-A 3-column grid of images with hover zoom and overlay effects.
-
-### 🔹 About
-A short personal bio highlighting skills, tools, and areas of interest.
-
-### 🔹 Certificates
-Clickable cards linking to PDF certificates for courses in Java, DSA, Python, UI/UX, Algorithms, and Cyber Awareness.
-
-### 🔹 Skills
-Grouped skill pills across three categories:
-- **Technical** — HTML, CSS, JavaScript
-- **Backend & Data** — PHP, Java, Python, MySQL, Firebase
-- **Tools** — VS Code, Git, GitHub, Vercel, Figma
-
-### 🔹 Contact
-Card-based links to LinkedIn, GitHub, Gmail, and Instagram.
+- **Download Resume (PDF)**: [Tanishq_Mehta_Resume.pdf](Tanishq_Mehta_Resume.pdf)
 
 ---
 
-## 🚀 Getting Started
+## 💻 Project Links
 
-### Prerequisites
-No build tools or dependencies required — this is a **pure HTML/CSS/JS** project.
+### 1. [Client Portal](https://gtedits-clientportal.vercel.app/)
+Full-stack client portal with role-based authentication, enabling clients to securely access personalized work summaries, generate new work requests, view deliverables, and download invoices.
+- **Tech Stack**: React, Express, Node.js, MongoDB
+- **Live Project Link**: [gtedits-clientportal.vercel.app](https://gtedits-clientportal.vercel.app/)
 
-### Run Locally
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/gt228-tan/Portfolio.git
-   cd Portfolio
-   ```
-2. **Open in browser**
-   - Simply open `index.html` in any modern browser, **or**
-   - Use a local server (e.g. VS Code Live Server extension) for the best experience.
+### 2. [GT Edits Portfolio Website](https://gtedits-portfolio.vercel.app/)
+Editor personal portfolio built with HTML, CSS, and JavaScript, deployed on Vercel with real-time database support.
+- **Tech Stack**: HTML, CSS, JavaScript, Vercel, Firebase
+- **Live Project Link**: [gtedits-portfolio.vercel.app](https://gtedits-portfolio.vercel.app/)
 
----
-
-## 🎨 Design System
-
-| Token | Value | Usage |
-|-------|-------|-------|
-| `--bg` | `#020049` | Page background |
-| `--sidebar` | `#2d2960` | Sidebar background |
-| `--card` | `#cee9ff` | Light card backgrounds |
-| `--text` | `#ffffff` | Primary text |
-| `--muted` | `#7a776f` | Secondary text / labels |
-| `--accent` | `#ffffff` | Accent / borders / active states |
-| `--link` | `#c8e6fd` | Hyperlink color |
-| `--tag-bg` | `#e2ded8` | Tech-stack tag backgrounds |
-
-**Fonts:** [DM Serif Display](https://fonts.google.com/specimen/DM+Serif+Display) (headings) · [DM Sans](https://fonts.google.com/specimen/DM+Sans) (body)
+### 3. [Desi Safar — Travel Explorer](https://github.com/gt228-tan/Desi-Safar---Travel-Explorer)
+A travel platform built for the modern Indian traveler to explore authentic, budget-friendly, and culturally-rich travel experiences.
+- **Tech Stack**: HTML, CSS, JavaScript, PHP, MySQL
+- **GitHub Repository Link**: [github.com/gt228-tan/Desi-Safar---Travel-Explorer](https://github.com/gt228-tan/Desi-Safar---Travel-Explorer)
 
 ---
 
-## 📱 Responsive Breakpoints
+## 📬 Contact Links
 
-| Breakpoint | Changes |
-|------------|---------|
-| `≤ 640px` | Sidebar shrinks to 72px, profile header stacks vertically, contact grid becomes single-column, action buttons stack, section padding reduced |
-
----
-
-## 🛠️ Tech Stack
-
-- **HTML5** — Semantic markup and structure
-- **CSS3** — Custom properties, Flexbox, Grid, animations, responsive media queries
-- **JavaScript (Vanilla)** — Tab switching, sidebar navigation, smooth scrolling
-
----
-
-## 📄 License
-
-This project is open source and available for personal use and learning.
+- 💼 **LinkedIn**: [linkedin.com/in/tanishq-mehta-51055127b](https://www.linkedin.com/in/tanishq-mehta-51055127b/)
+- 🐙 **GitHub**: [github.com/gt228-tan](https://github.com/gt228-tan)
+- ✉️ **Gmail**: [gtbtbhay22@gmail.com](mailto:gtbtbhay22@gmail.com)
+- 📸 **Instagram**: [@gt._.edits](https://www.instagram.com/gt._.edits/)
 
 ---
 
 <div align="center">
-
-Made with ❤️ by **Tanishq Mehta**
-
+  Made with ❤️ by <b>Tanishq Mehta</b>
 </div>
